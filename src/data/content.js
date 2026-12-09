@@ -29,7 +29,7 @@ export const features = [
 ];
 
 export const completionist = {
-  name: "Completionist",
+  name: "Completionist.",
   tagline: "Track. Complete. Feel Accomplished.",
   description:
     "A simple way to track your gaming progress. Follow quests, collectables, locations and miscellaneous items, then choose what counts toward finishing a game.",
