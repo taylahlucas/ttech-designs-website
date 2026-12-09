@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { CheckIcon, ExternalIcon, GridIcon, RocketIcon } from "../components/Icons";
-import { Logo } from "../components/Logo";
 import { Phones } from "../components/Phones";
 import { completionist, site } from "../data/content";
 
@@ -27,7 +26,13 @@ export function Apps() {
       <article className="app-card" id="completionist">
         <div className="app-copy">
           <div className="app-heading">
-            <Logo size={54} />
+            <img
+              className="app-icon"
+              src="/completionist-icon.png"
+              width="54"
+              height="54"
+              alt=""
+            />
             <div>
               <h2>{completionist.name}</h2>
               <p>{completionist.tagline}</p>
